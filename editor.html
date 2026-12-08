@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Редактор демо — Валерия</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { background: var(--paper); }
+    .editor { max-width: 780px; padding-block: 42px; }
+    .editor h1 { font-size: clamp(2.6rem, 8vw, 4rem); line-height: 1.05; margin-block: 16px 10px; }
+    .editor-intro { color: var(--muted); margin-bottom: 22px; }
+    .editor-actions { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; margin-bottom: 14px; }
+    .editor-status { min-height: 1.7em; color: var(--wine); margin-bottom: 12px; }
+    .editor details { border-top: 1px solid var(--line); padding-block: 12px; }
+    .editor summary { cursor: pointer; font-weight: 700; }
+    .editor label { display: grid; gap: 4px; font-size: .9rem; margin-block: 12px; }
+    .editor textarea { width: 100%; padding: 8px; border: 1px solid var(--line); background: #fcf7f0; color: var(--ink); resize: vertical; font-size: 1rem; }
+    .editor select { min-height: 40px; margin-bottom: 13px; padding: 5px 12px; background: #fcf7f0; }
+  </style>
+  <script src="content.js" defer></script>
+  <script src="editor.js" defer></script>
+</head>
+<body>
+  <main class="wrap editor">
+    <a class="brand" href="./"><span class="brand-name">Валерия</span><span class="brand-caption">Частная практика</span></a>
+    <h1>Редактор демо</h1>
+    <p class="editor-intro">Изменения для просмотра хранятся в этом браузере. Чтобы перенести их в проект, скачайте файл и замените им <code>content.js</code>.</p>
+    <div class="editor-actions">
+      <button class="button button-primary" type="button" id="save">Сохранить для просмотра</button>
+      <button class="button button-outline" type="button" id="export">Скачать content.js</button>
+      <a class="button button-outline" href="./" target="_blank" rel="noopener" id="preview">Открыть сайт</a>
+    </div>
+    <p role="status" class="editor-status" id="status"></p>
+    <div id="sections"></div>
+  </main>
+</body>
+</html>
